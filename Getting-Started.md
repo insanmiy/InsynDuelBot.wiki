@@ -2,7 +2,7 @@
 
 ## Install
 
-1. Build The Plugin Using The Instructions Below.
+1. Build The Plugin Using The Instructions At The Bottom.
 2. Copy The Plugin JAR From `build/libs/` Into Your Paper Server's `plugins/` Folder.
 3. Start The Server And Check Its Log For Plugin Startup Errors.
 
